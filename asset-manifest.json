@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/React-Task-22B/static/css/main.08698369.css",
+    "main.js": "/React-Task-22B/static/js/main.71eade90.js",
+    "index.html": "/React-Task-22B/index.html",
+    "main.08698369.css.map": "/React-Task-22B/static/css/main.08698369.css.map",
+    "main.71eade90.js.map": "/React-Task-22B/static/js/main.71eade90.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.08698369.css",
+    "static/js/main.71eade90.js"
+  ]
+}
